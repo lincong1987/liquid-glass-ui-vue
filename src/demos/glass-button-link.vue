@@ -1,10 +1,16 @@
 <script setup lang="ts">
-import { h } from 'vue'
+import { computed, h } from 'vue'
 import { HugeiconsIcon } from '@hugeicons/vue'
 import { ArrowRight02Icon } from '@hugeicons/core-free-icons'
 import { GlassButton } from '@/components/liquid-glass'
+import { lang } from '@/i18n'
 
 const arrow = h(HugeiconsIcon, { icon: ArrowRight02Icon })
+const docsHref = computed(() =>
+  lang.value === 'zh'
+    ? 'https://github.com/lincong1987/liquid-glass-ui-vue/blob/main/README.zh-CN.md'
+    : 'https://github.com/lincong1987/liquid-glass-ui-vue#readme',
+)
 </script>
 
 <template>
@@ -14,7 +20,7 @@ const arrow = h(HugeiconsIcon, { icon: ArrowRight02Icon })
       <p class="mt-2 text-base text-neutral-600 dark:text-neutral-400">Everything you need is in the docs.</p>
     </div>
     <GlassButton as-child material="tinted" size="lg" :icon="arrow" class="bg-violet-600 text-white">
-      <a href="/docs">Read the docs</a>
+      <a :href="docsHref" target="_blank" rel="noreferrer">Read the docs</a>
     </GlassButton>
   </div>
 </template>

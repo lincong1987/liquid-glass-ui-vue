@@ -10,7 +10,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Tailwind CSS v4](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
 
-[English](./README.md) · [简体中文](./README.zh-CN.md) · [文档](https://liquidglass.onemorethink.dev/docs)
+[English](./README.md) · [简体中文](./README.zh-CN.md) · [组件一览](#-组件一览)
 
 ![Liquid Glass UI Vue 中英文画廊 —— GlassButton 组件](./.github/assets/gallery-button-zh.png)
 
@@ -38,7 +38,7 @@
 | 覆盖层 | `GlassDialog`（升起）· `GlassAccordion`（展开）· `GlassToaster`（到达） | 9 |
 | 导航与转场 | `GlassDropdownMenu`（展开）· `GlassPopover`（翻出）· `GlassMenu`（生长）· `GlassCarousel`（滑动）· `sweepPage`（翻页） | 11 |
 
-每个组件只对应一个动词，彼此不重叠。属性、状态与行为说明见[文档](https://liquidglass.onemorethink.dev/docs)。
+每个组件只对应一个动词，彼此不重叠。属性、状态与行为说明见[组件源码](./src/components/liquid-glass)。
 
 ### 画廊预览
 

@@ -10,7 +10,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Tailwind CSS v4](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
 
-[English](./README.md) · [简体中文](./README.zh-CN.md) · [Documentation](https://liquidglass.onemorethink.dev/docs)
+[English](./README.md) · [简体中文](./README.zh-CN.md) · [Components](#-components)
 
 ![Liquid Glass UI Vue — bilingual gallery with GlassButton components](./.github/assets/gallery-button.png)
 
@@ -38,7 +38,7 @@ A **Vue 3 component library** with **22 components** and **56 interactive exampl
 | Overlays | `GlassDialog` (rise) · `GlassAccordion` (part) · `GlassToaster` (arrive) | 9 |
 | Navigation & motion | `GlassDropdownMenu` (open) · `GlassPopover` (unfold) · `GlassMenu` (grow) · `GlassCarousel` (swipe) · `sweepPage` (turn) | 11 |
 
-Each component is named for the one thing it does; no two overlap. Props, states and behaviour notes are available in the [documentation](https://liquidglass.onemorethink.dev/docs).
+Each component is named for the one thing it does; no two overlap. Props, states and behaviour notes live alongside the [component source](./src/components/liquid-glass).
 
 ### Gallery preview
 
