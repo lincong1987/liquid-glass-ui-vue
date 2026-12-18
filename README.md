@@ -4,7 +4,7 @@
 
 **A Vue 3 component library for liquid glass interfaces — 22 components, 56 live examples, drawn in WebGL2.**
 
-[![npm](https://img.shields.io/npm/v/liquidglass-ui-vue.svg)](https://www.npmjs.com/package/liquidglass-ui-vue)
+[![npm](https://img.shields.io/npm/v/@cleverlin/liquidglass-ui-vue.svg)](https://www.npmjs.com/package/@cleverlin/liquidglass-ui-vue)
 [![Live Demo](https://img.shields.io/badge/demo-lincong1987.github.io%2Fliquid--glass--ui--vue-blue)](https://lincong1987.github.io/liquid-glass-ui-vue/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/lincong1987/liquid-glass-ui-vue/blob/main/LICENSE)
 [![Vue 3](https://img.shields.io/badge/Vue-3.5-42b883?logo=vue.js&logoColor=white)](https://vuejs.org)
@@ -32,13 +32,13 @@ A **Vue 3 component library** with **22 components** and **56 interactive exampl
 ## 📦 Install
 
 ```bash
-npm install liquidglass-ui-vue
+npm install @cleverlin/liquidglass-ui-vue
 ```
 
 ```ts
 import { createApp } from 'vue'
-import { GlassButton, GlassTabs } from 'liquidglass-ui-vue'
-import 'liquidglass-ui-vue/style.css'
+import { GlassButton, GlassTabs } from '@cleverlin/liquidglass-ui-vue'
+import '@cleverlin/liquidglass-ui-vue/style.css'
 ```
 
 Requires **Vue 3.5+**. The package ships its own compiled CSS, so Tailwind is not required.
@@ -50,7 +50,7 @@ If your project already uses Tailwind CSS v4 and you want the components to foll
 ```css
 /* app.css */
 @import 'tailwindcss';
-@source '../node_modules/liquidglass-ui-vue/src/components/liquid-glass';
+@source '../node_modules/@cleverlin/liquidglass-ui-vue/src/components/liquid-glass';
 ```
 
 Use one of the two style routes — do not import both.
@@ -101,8 +101,8 @@ npm run dev       # gallery at http://127.0.0.1:9863
 ```vue
 <script setup lang="ts">
 import { ref } from 'vue'
-import { GlassButton, GlassTabs } from 'liquidglass-ui-vue'
-import 'liquidglass-ui-vue/style.css'
+import { GlassButton, GlassTabs } from '@cleverlin/liquidglass-ui-vue'
+import '@cleverlin/liquidglass-ui-vue/style.css'
 
 const view = ref('week')
 const options = [

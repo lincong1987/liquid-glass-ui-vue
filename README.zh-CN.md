@@ -4,7 +4,7 @@
 
 **面向 Vue 3 的液态玻璃组件库 —— 22 个组件、56 个交互示例，由 WebGL2 实时渲染。**
 
-[![npm](https://img.shields.io/npm/v/liquidglass-ui-vue.svg)](https://www.npmjs.com/package/liquidglass-ui-vue)
+[![npm](https://img.shields.io/npm/v/@cleverlin/liquidglass-ui-vue.svg)](https://www.npmjs.com/package/@cleverlin/liquidglass-ui-vue)
 [![在线体验](https://img.shields.io/badge/demo-lincong1987.github.io%2Fliquid--glass--ui--vue-blue)](https://lincong1987.github.io/liquid-glass-ui-vue/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/lincong1987/liquid-glass-ui-vue/blob/main/LICENSE)
 [![Vue 3](https://img.shields.io/badge/Vue-3.5-42b883?logo=vue.js&logoColor=white)](https://vuejs.org)
@@ -32,13 +32,13 @@
 ## 📦 安装
 
 ```bash
-npm install liquidglass-ui-vue
+npm install @cleverlin/liquidglass-ui-vue
 ```
 
 ```ts
 import { createApp } from 'vue'
-import { GlassButton, GlassTabs } from 'liquidglass-ui-vue'
-import 'liquidglass-ui-vue/style.css'
+import { GlassButton, GlassTabs } from '@cleverlin/liquidglass-ui-vue'
+import '@cleverlin/liquidglass-ui-vue/style.css'
 ```
 
 需要 **Vue 3.5+**。包内自带编译好的 CSS，不要求项目安装 Tailwind。
@@ -50,7 +50,7 @@ import 'liquidglass-ui-vue/style.css'
 ```css
 /* app.css */
 @import 'tailwindcss';
-@source '../node_modules/liquidglass-ui-vue/src/components/liquid-glass';
+@source '../node_modules/@cleverlin/liquidglass-ui-vue/src/components/liquid-glass';
 ```
 
 两种样式方式二选一，不要同时引入。
@@ -101,8 +101,8 @@ npm run dev       # 画廊 http://127.0.0.1:9863
 ```vue
 <script setup lang="ts">
 import { ref } from 'vue'
-import { GlassButton, GlassTabs } from 'liquidglass-ui-vue'
-import 'liquidglass-ui-vue/style.css'
+import { GlassButton, GlassTabs } from '@cleverlin/liquidglass-ui-vue'
+import '@cleverlin/liquidglass-ui-vue/style.css'
 
 const view = ref('week')
 const options = [

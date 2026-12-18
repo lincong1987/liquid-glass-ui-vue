@@ -1,5 +1,5 @@
 {
-  "name": "liquidglass-ui-vue",
+  "name": "@cleverlin/liquidglass-ui-vue",
   "version": "1.0.0",
   "type": "module",
   "description": "Vue 3 component library for liquid glass interfaces — 22 glass components drawn in WebGL2",
