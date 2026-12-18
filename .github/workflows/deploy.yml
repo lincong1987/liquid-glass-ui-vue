@@ -29,12 +29,12 @@ jobs:
         run: npm ci
 
       - name: Build static site
-        run: npm run build
+        run: npm run build:site
         env:
           VITE_BASE: /liquid-glass-ui-vue/
 
       - name: Add 404 fallback
-        run: cp dist/index.html dist/404.html
+        run: cp dist-site/index.html dist-site/404.html
 
       - uses: actions/configure-pages@v5
         with:
@@ -42,7 +42,7 @@ jobs:
 
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: dist-site
 
   deploy:
     needs: build

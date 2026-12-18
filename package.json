@@ -1,20 +1,70 @@
 {
-  "name": "liquid-glass-ui-vue",
-  "private": true,
+  "name": "liquidglass-ui-vue",
+  "version": "1.0.0",
   "type": "module",
+  "description": "Vue 3 component library for liquid glass interfaces — 22 glass components drawn in WebGL2",
+  "keywords": [
+    "vue",
+    "vue3",
+    "liquid-glass",
+    "glass",
+    "webgl2",
+    "component-library",
+    "ui",
+    "apple"
+  ],
+  "author": "lincong1987",
+  "license": "MIT",
+  "homepage": "https://lincong1987.github.io/liquid-glass-ui-vue/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lincong1987/liquid-glass-ui-vue.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lincong1987/liquid-glass-ui-vue/issues"
+  },
+  "files": [
+    "dist",
+    "src/components/liquid-glass"
+  ],
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/types/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./style.css": "./dist/style.css",
+    "./package.json": "./package.json"
+  },
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
   "scripts": {
     "dev": "vite --host 127.0.0.1 --port 9863 --strictPort",
-    "build": "vue-tsc --noEmit && vite build",
-    "preview": "vite preview --host 127.0.0.1 --port 9863"
+    "build": "npm run build:lib",
+    "build:lib": "vite build --config vite.lib.config.ts && vue-tsc -p tsconfig.lib.json && npm run build:css",
+    "build:css": "tailwindcss -i ./src/library.css -o ./dist/style.css --minify",
+    "build:site": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 9863",
+    "prepack": "npm run build:lib"
+  },
+  "peerDependencies": {
+    "vue": "^3.5.0"
   },
   "dependencies": {
-    "@hugeicons/core-free-icons": "^4.5.0",
-    "@hugeicons/vue": "^1.0.9",
     "@ui-sdk/core": "0.1.0-beta.25",
-    "@ui-sdk/vue": "0.1.0-beta.25",
-    "vue": "^3.5.43"
+    "@ui-sdk/vue": "0.1.0-beta.25"
   },
   "devDependencies": {
+    "@hugeicons/core-free-icons": "^4.5.0",
+    "@hugeicons/vue": "^1.0.9",
+    "@tailwindcss/cli": "^4.3.3",
     "@tailwindcss/vite": "^4.3.3",
     "@vitejs/plugin-vue": "^6.0.1",
     "@vitejs/plugin-vue-jsx": "^5.1.1",
@@ -22,13 +72,7 @@
     "tailwindcss": "^4.3.3",
     "typescript": "~5.9.3",
     "vite": "^8.2.1",
+    "vue": "^3.5.43",
     "vue-tsc": "^3.4.1"
-  },
-  "description": "Vue 3 component library for liquid glass interfaces — 22 glass components drawn in WebGL2",
-  "license": "MIT",
-  "homepage": "https://lincong1987.github.io/liquid-glass-ui-vue/",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/lincong1987/liquid-glass-ui-vue.git"
   }
 }

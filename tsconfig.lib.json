@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "declaration": true,
+    "emitDeclarationOnly": true,
+    "rootDir": "src/components/liquid-glass",
+    "outDir": "dist/types"
+  },
+  "include": ["src/components/liquid-glass/**/*.ts", "src/components/liquid-glass/**/*.tsx"]
+}
